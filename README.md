@@ -5,13 +5,15 @@
 We answer the multiplier question of Glampe et al. (2026, arXiv:2610.15131v1, p. 2, after (10)) by classifying all positive k for which G(kn) is a polynomial of degree at most k in G(n) with fixed coefficients up to parity signs. We prove the converse to their real-root constructions. Comparison of characteristic powers reduces the growing nonreal case to periodic factors whose nonzero values must have equal magnitude when k > 1 and the target is nonzero. For seeds (1,0) and coefficients (t,−t²) with |t| ≥ 2, precisely k ≡ 1 (mod 6) work, and the polynomial is uniquely X^k.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25862115](https://doi.org/10.5281/zenodo.25862115)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25862114](https://doi.org/10.5281/zenodo.25862114)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [glampe-2026-six-period-multipliers](https://mathesis-omega-research.apps.chrono-ai.fun/papers/glampe-2026-six-period-multipliers?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2027). Polynomial multipliers for gibonacci sequences: Answering the question of Glampe, Joshi, Malla, Richey and Wright. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/glampe-2026-six-period-multipliers?version=1
+Haobo Ma, Wenlin Zhang (2027). Polynomial multipliers for gibonacci sequences: Answering the question of Glampe, Joshi, Malla, Richey and Wright. Mathesis, version 1. https://doi.org/10.5281/zenodo.25862115
 
 ## Statement progress
 
