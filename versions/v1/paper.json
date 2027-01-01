@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 75740,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "23ef65cf57db92ceb4ceed4f30f2e75d5799b16727e4ed8f37e79ab7dab169c7",
+      "sha256": "23ef65cf57db92ceb4ceed4f30f2e75d5799b16727e4ed8f37e79ab7dab169c7"
+    },
+    "source": {
+      "bytes": 9999,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "dff52a20b5de1ad8235d70ca4d03e49b256c70f4dc6db4e03618335a115f8647",
+      "sha256": "dff52a20b5de1ad8235d70ca4d03e49b256c70f4dc6db4e03618335a115f8647"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the multiplier question of Glampe et al. (2026, arXiv:2610.15131v1, p. 2, after (10)) by classifying all positive k for which G(kn) is a polynomial of degree at most k in G(n) with fixed coefficients up to parity signs. We prove the converse to their real-root constructions. Comparison of characteristic powers reduces the growing nonreal case to periodic factors whose nonzero values must have equal magnitude when k > 1 and the target is nonzero. For seeds (1,0) and coefficients (t,−t²) with |t| ≥ 2, precisely k ≡ 1 (mod 6) work, and the polynomial is uniquely X^k.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "eb2df226a001db96b9811a09f8b2bf89eee48a1d",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S1/Recurrence/GlampeSixPeriodMultipliers.lean#L85"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 75740,
+      "sha256": "23ef65cf57db92ceb4ceed4f30f2e75d5799b16727e4ed8f37e79ab7dab169c7",
+      "url": "/api/v1/collected-papers/glampe-2026-six-period-multipliers/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2027-01-01T08:35:45.369460104Z",
+    "record": "glampe-2026-six-period-multipliers",
+    "repository_name": "10.5281-zenodo.25862114-polynomial-multipliers-for-gibonacci-sequences-answering-the-question-of",
+    "source": {
+      "bytes": 9999,
+      "sha256": "dff52a20b5de1ad8235d70ca4d03e49b256c70f4dc6db4e03618335a115f8647",
+      "url": "/api/v1/collected-papers/glampe-2026-six-period-multipliers/files/source?version=1"
+    },
+    "title": "Polynomial multipliers for gibonacci sequences: Answering the question of Glampe, Joshi, Malla, Richey and Wright",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2027-01-01T08:35:45.369460104Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "glampe-2026-six-period-multipliers"
+  }
+}

@@ -1,0 +1,314 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Polynomial multipliers for gibonacci sequences},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={The question of Glampe et al.; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Polynomial multipliers for gibonacci sequences\\
+\large Answering the question of Glampe, Joshi, Malla, Richey and Wright}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\[-1pt]
+\small ChronoAI Pte Ltd, Singapore}
+\date{21 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We answer the multiplier question of Glampe et al.\ (2026, arXiv:2610.15131v1,
+p.~2, after (10)) by classifying all positive $k$ for which $G_{kn}$ is
+a polynomial of degree at most $k$ in $G_n$ with fixed coefficients up to
+parity signs. We prove the converse to their real-root constructions.
+Comparison of characteristic powers reduces the growing nonreal case
+to periodic factors whose nonzero values must have equal magnitude
+when $k>1$ and the target is nonzero. For seeds $(1,0)$ and coefficients
+$(t,-t^2)$ with $|t|\ge2$, precisely $k\equiv1\pmod6$ work, and the
+polynomial is uniquely $X^k$.
+\end{abstract}
+
+\section{Which multipliers work?}
+``Given a gibonacci sequence, for which values of $k$ do such identities
+exist? How are the coefficients obtained?'' \cite[p.~2, after (10)]{G}
+We give tests on the roots and seeds and a rational formula in each
+positive case. With $(r,s)=(2,-4)$, the seeds $(1,0)$ give exactly
+$k\equiv1\pmod6$, whereas $(1,1)$ gives only $k=1$.
+
+As in \cite[(9)--(10)]{G}, take integers $a,b,r,s$ with $(a,b)\ne(0,0)$
+and $rs\ne0$. Put $G_0=a$, $G_1=b$, $G_{n+2}=rG_{n+1}+sG_n$.
+A positive integer $k$ works if over a given field $K$ of characteristic
+zero there are fixed $c_i\in K$ and $\varepsilon_i\in\{0,1\}$ with
+\begin{equation}\label{eq}
+ G_{kn}=\sum_{i=0}^k c_i(-1)^{n\varepsilon_i}G_n^i\qquad(n\ge0).
+\end{equation}
+We allow degree at most $k$, including the zero polynomial.
+Glampe et al.\ already give the real-root constructions below.
+Their Theorem~1 gives parity signs in Cases 2 and 3 for $s=\pm1$
+\cite[p.~4, (16)--(17)]{G}. Their Corollaries 3 and 4 handle a root
+$\pm1$ for distinct roots \cite[p.~6, (23)--(24)]{G}, and their
+Proposition~5 treats repeated roots \cite[p.~7, (25)--(27)]{G}.
+We prove necessity in parts 1 and 2 and classify nonreal roots in parts 3 and 4.
+
+\begin{theorem}\label{main}
+Let $G_0=a,G_1=b,G_{n+2}=rG_{n+1}+sG_n$ with integer data,
+$(a,b)\ne(0,0)$ and $rs\ne0$. Call $G$ geometric if $G_n=a\lambda^n$
+for a root $\lambda$ of $X^2-rX-s$. Over any characteristic-zero field,
+$k=1$ satisfies \eqref{eq}. For integers $k\ge2$ the following tests
+decide \eqref{eq}, and rational coefficients suffice whenever it holds.
+\begin{enumerate}
+\item For a geometric sequence every $k$ works. For a nongeometric
+sequence with a repeated root, every $k$ works if the root is $\pm1$,
+and none works otherwise.
+\item For distinct real roots and a nongeometric sequence, $k$ works
+exactly when a root is $\pm1$, or when $|s|=1$ and either $2b=ra$
+or both $a=0$ and $k$ is odd.
+\item For nonreal roots with $s=-1$, put $(x,y,z)=(G_0,G_2,G_4)$.
+Every $k$ works except when $k\equiv2\pmod3$ and $x$ equals exactly
+one of $y,z$.
+\item For nonreal roots with $q=-s>1$, put $d=r^2/q$.
+The complete list is
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Condition & Seeds & Multipliers\\
+\midrule
+$d=1,2,3$ & $a=0$ & $m\mid k$, with $m=3,4,6$ respectively\\
+$d=1$ & $a=0$ & $k\equiv\pm1\pmod6$\\
+$d=1$ & $a\ne0$, $b\in\{0,ra\}$ & $k\equiv1\pmod6$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first row gives $G_{kn}=0$ for all $n$. In part 4 every
+solution has just the term $c_kG_n^k$, possibly zero.
+\end{enumerate}
+\end{theorem}
+
+For necessity we restrict to even $n$, where a single polynomial
+$P(X)=\sum c_iX^i$ must work.
+We may test existence over $\mathbb C$. For fixed bits the
+equations are linear over $\mathbb Q$ in $k+1$ unknowns. Finitely many
+augmented rows span all the rows, and rational elimination gives a
+rational solution whenever there is one over any such $K$. The same
+argument transfers uniqueness by rank.
+
+\section{Real roots}
+A geometric sequence has $a\ne0$ and $G_{kn}=a^{1-k}G_n^k$
+\cite[Thm.~1, Case 1, (15), and Prop.~5, (25)]{G}.
+For a repeated root $\lambda=r/2$, necessarily integral since
+$\lambda^2=-s$, the solution is $(a+Bn)\lambda^n$, with $B=b/\lambda-a$.
+If $\lambda=\pm1$, substitution gives \cite[Prop.~5, (26)--(27)]{G}
+\[
+ G_{kn}=k\lambda^{(k-1)n}G_n+(1-k)a\lambda^{kn}.
+\]
+For $|\lambda|>1$ and $B\ne0$, the ratio $G_{kn}/G_n^k$ along even
+indices is asymptotic to $kB^{1-k}n^{1-k}$. Its limit forces $c_k=0$,
+whereas $|G_{kn}/G_n^{k-1}|$ grows without bound. This excludes $P$
+and proves the restriction suggested in \cite[p.~7, \S4]{G}.
+
+For distinct real roots order them by $|\alpha|>|\beta|$ (since $r\ne0$).
+Then $|\alpha|>1$ as $|\alpha\beta|=|s|\ge1$. Write
+$G_n=A\alpha^n+B\beta^n$ with $A=(b-a\beta)/(\alpha-\beta)$,
+$B=a-A$. Both coefficients are nonzero in the remaining case.
+For $\beta=\pm1$, solving for $A\alpha^n$ gives \cite[(23)--(24)]{G}
+\[
+ G_{kn}=A^{1-k}(G_n-B\beta^n)^k+B\beta^{kn}.
+\]
+The constant terms have the same parity factor, and all coefficients
+are rational since the other root is integral.
+
+Suppose $|s|>1$ and $|\beta|\ne1$. Along even $n$, division by
+$\alpha^{kn}$ first gives $c_k=A^{1-k}$. Subtracting this term yields
+\[
+ G_{kn}-A^{1-k}G_n^k\sim -kB(\alpha^{k-1}\beta)^n.
+\]
+Every further binomial term and $B\beta^{kn}$ lose at least
+one factor $(\beta/\alpha)^n$ relative to this scale. A nonzero
+remainder polynomial of degree $j<k$ has exponential rate
+$|\alpha|^j$. The required rate $|\alpha|^{k-1}|\beta|$ exceeds
+$|\alpha|^{k-1}$ if $|\beta|>1$, and lies strictly between
+$|\alpha|^{k-2}$ and $|\alpha|^{k-1}$ otherwise, since
+$|\alpha\beta|>1$. Both possibilities are impossible.
+
+Finally let $|s|=1$. At $X=\alpha^n$ for even $n$ we have
+\[
+ P(AX+B/X)=AX^k+B/X^k.
+\]
+This Laurent identity holds identically by the infinite set of inputs.
+Comparing the extreme coefficients gives $c_k=A^{1-k}=B^{1-k}$.
+Over the reals this requires $A=B$ ($2b=ra$), or $A=-B$ ($a=0$)
+with $k$ odd. For sufficiency we write the identities of Glampe et al.\
+\cite[Thm.~1, Cases 2--3, (16)--(17), p.~4]{G} recursively.
+Put $D_0=2$, $D_1=X$ and
+$D_{j+2}=XD_{j+1}-YD_j$. Induction gives
+$D_j(u+v,uv)=u^j+v^j$. Thus in either case
+\[
+ G_{kn}=A^{1-k}D_k(G_n,AB(-s)^n).
+\]
+Each term has the form $X^{k-2i}Y^i$ times an integer. Here $AB$ is
+rational, and so is $A^{1-k}$ since $A=B=a/2$ or $A^2=-AB$ with $k$
+odd in the latter case. This proves parts 1 and 2. In particular, for
+Fibonacci and Pell, $(a,b,s)=(0,1,1)$ and $r=1,2$ respectively.
+Neither has a root $\pm1$, so only odd $k$ work, proving the necessity
+asserted in \cite[p.~4]{G}. Lucas has $(a,b,r,s)=(2,1,1,1)$ and
+$2b=ra$, so every $k$ works.
+
+\section{Nonreal roots}
+If $s=-1$, then $r=\pm1$ and the recurrence gives $G_{n+3}=-rG_n$.
+On even indices the inputs repeat as $x,y,z$. According as
+$k\equiv0,1,2\pmod3$, the outputs are $(x,x,x)$, $(x,y,z)$ or
+$(x,z,y)$. Equal inputs must have equal outputs, which fails exactly
+in the exception of part 3. Otherwise interpolate the distinct pairs
+over $\mathbb Q$ to get $P$ of degree at most two. Put $\delta=-r$.
+At odd indices use $\delta^k P(\delta X)$, since translating by three
+multiplies inputs by $\delta$ and outputs by $\delta^k$, and covers
+all odd residues modulo six. The coefficients change only by signs.
+
+Now let $q=-s>1$ and $R=\sqrt q$. Write
+$G_n=A\alpha^n+\overline A\beta^n$ with $\beta=\overline\alpha$,
+$|\alpha|=R$ and $A\ne0$. If $\zeta=\alpha/\beta$ has infinite order,
+the bases
+\[
+  (\alpha^j\beta^{i-j})^2,\qquad 0\le j\le i\le k,
+\]
+are distinct by magnitude across degrees and by the order of $\zeta$
+within each degree. Their powers at $n/2=0,1,\ldots$ are linearly
+independent by the Vandermonde determinant. The two extreme bases of
+degree $k$ on the left force $c_k\ne0$, but the base with $i=k,j=1$
+then has nonzero coefficient $kc_k A\overline A^{k-1}$ only on the
+right. Thus $\zeta$ must have finite order $m$.
+
+Since $d=2+\zeta+\zeta^{-1}$ is now a rational algebraic integer
+and $0<d<4$, it equals $1,2,3$, giving $m=3,4,6$ respectively
+(cf.\ \cite[Thm.~1.2(v)--(vii), pp.~292--293]{S}). The real sequence
+$h_n=G_n/R^n$ has period $2m$ since $(\alpha/R)^2=\zeta$.
+Some even $u$ has $h_u\ne0$ since $G_0=G_2=0$ would imply $rb=0$
+and $a=b=0$. For $n=u+2mj$ we have
+\[
+ P(R^nh_u)=R^{kn}h_{ku}.
+\]
+The inputs are infinitely many distinct points. Hence $P=cX^k$,
+with $c=h_{ku}/h_u^k$. Equation~\eqref{eq} becomes
+\[
+ h_{kn}=c(-1)^{n\varepsilon_k}h_n^k .
+\]
+If $c=0$, then $a=0$. In this case $A=-\overline A\ne0$, so $G_j=0$
+exactly when $m\mid j$. This gives precisely the first row.
+
+Suppose $c\ne0$. Multiplication of indices by $k$ sends every positive
+magnitude $v=|h_n|$ to $|c|v^k$. This strictly increasing map of a finite
+ordered set into itself fixes every element. Thus all positive magnitudes
+equal $|c|^{-1/(k-1)}$. Since
+$h_{n+2}+h_n=(r/R)h_{n+1}$, choosing $h_{n+1}\ne0$ shows that $r/R$
+is integral. Hence $d=1$.
+
+Normalize instead by $r^n$ and put $v=b/r$. The cycle is
+\[
+ (G_j/r^j)_{j=0}^5=(a,v,v-a,-a,-v,a-v),
+\]
+as follows by iteration or \cite[p.~166, (2.36)]{H}. Equal nonzero
+magnitudes require $a=0$, $v=0$, or $v=a$, since $v=-a\ne0$
+would give $|v-a|=2|a|$. Translating $n$ by three multiplies the
+normalized target and the normalized $k$th power by $(-1)^k$,
+forcing $\varepsilon_k=0$ at any nonzero input.
+
+For $a=0$, the normalized inputs at $1,2$ coincide. Among residues
+not divisible by three, $k\equiv2,4\pmod6$ give opposite outputs there.
+Residues $1,5$ preserve and negate the cycle respectively, giving
+$c=v^{1-k},-v^{1-k}$ respectively. For $a\ne0$, index zero forces
+$c=a^{1-k}$. The zero class modulo three is $1$ if $v=0$ and $2$ if
+$v=a$, so its preservation forces $k\equiv1\pmod3$. The even choice
+$k\equiv4\pmod6$ fails at index $2$ if $v=0$ and index $4$ if $v=a$.
+In both cases the normalized input and output are $-a$, but $c(-a)^k=a$.
+Residue $1$ modulo six works since it preserves the cycle and
+$cw^k=w$ for $w=0,\pm a$. This proves part 4.
+
+
+\section{Consequences}
+\begin{corollary}
+Let $t$ be an integer with $|t|\ge2$, $G_0=1$, $G_1=0$ and
+$G_{n+2}=tG_{n+1}-t^2G_n$. For a positive integer $k$ over any
+characteristic-zero field, \eqref{eq} holds exactly when $k\equiv1\pmod6$.
+Every solution has $c_k=1$, $\varepsilon_k=0$ and $c_i=0$ for $i<k$,
+with arbitrary bits at those lower degrees.
+\end{corollary}
+\begin{proof}
+Apply the last row with $v=0$. For $k=1$, infinitely many distinct
+inputs $G_{6j}=t^{6j}$ force $P=X$ and $G_5=t^5\ne0$ fixes the sign.
+\end{proof}
+
+Thus $G_{7n}=G_n^7$ supplies an additional family for \cite[\S5]{G}.
+The seeds exclude the three cases of their Theorem~1 since $G_2\ne0$,
+$a\ne0$ and $2b\ne ra$. Neither root is real.
+Their example \cite[p.~5, (18)]{G} already answers negatively the question
+of alternating zeros \cite[p.~2]{G}. The next example forces full support
+for every $k\ge2$.
+
+\begin{corollary}
+Let $G_n=2+2^n$ and let $k\ge2$ be an integer. Over any
+characteristic-zero field, \eqref{eq} holds uniquely with
+$\sum_{i=0}^k c_i X^i=2+(X-2)^k$. Every $c_i$ is nonzero and
+every $\varepsilon_i=0$.
+\end{corollary}
+\begin{proof}
+For $(a,b,r,s)=(3,4,3,-2)$, Corollary~3 of Glampe et al.\
+\cite[p.~6, (23)]{G} gives $G_{kn}=2+(G_n-2)^k$.
+The constant term is $2+(-2)^k\ne0$ and every positive degree has
+a nonzero binomial coefficient times a power of $-2$. Infinitely many
+distinct inputs of each parity force this polynomial on both, hence
+all signs are positive.
+\end{proof}
+
+The periodic argument also addresses the suggestion in \cite[p.~8, \S5]{G}
+to enlarge the class of sequences.
+\begin{corollary}
+Let $G_n=t^nh_n$ with $t\in\mathbb Q$, $|t|>1$ and a rational sequence
+$h$ of period $L\ge1$, nonzero at some even index. For an integer $k\ge2$
+over any characteristic-zero field, \eqref{eq} holds exactly when
+there are $c\in\mathbb Q$ and $e\in\{0,1\}$ with
+\[
+ h_{kj}=c(-1)^{ej}h_j^k\quad (0\le j<2L).
+\]
+Then all coefficients except possibly $c_k=c$ vanish. If $c\ne0$,
+the nonzero $|h_j|$ are equal.
+\end{corollary}
+\begin{proof}
+Choose even $u$ with $h_u\ne0$. The inputs at $u+2Lj$ force
+$P(X)=(h_{ku}/h_u^k)X^k$ by the same infinite-point argument.
+Cancelling $t^{kn}$ gives the test, which suffices by periodicity.
+For $c\ne0$ the increasing map $v\mapsto |c|v^k$ on the finite set
+of positive magnitudes fixes each one, as in Section~3.
+\end{proof}
+
+\paragraph{Verification.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S1/Recurrence/GlampeSixPeriodMultipliers.lean\#L85}{Lean theorem on six-period multipliers}
+(\texttt{multipliers\_iff}, line~85)
+proves the existence equivalence in Corollary~2 for every field of
+characteristic zero. Coefficient uniqueness, Theorem~1 and Corollaries~3--4
+have written proofs. The accompanying scripts check finite examples
+by exact rational interpolation.
+
+\begin{thebibliography}{9}
+\bibitem{G} Joey Glampe, Aryaman Joshi, Swagat Malla, Matthew Richey and
+Matthew Wright, \emph{Polynomial Identities for Generalized Fibonacci Sequences},
+\href{https://arxiv.org/abs/2610.15131v1}{arXiv:2610.15131v1} (2026).
+\bibitem{H} A. F. Horadam,
+\href{https://www.fq.math.ca/Scanned/3-3/horadam.pdf}{Basic properties of a certain generalized sequence of numbers},
+\emph{Fibonacci Quarterly} \textbf{3} (1965), 161--176.
+\bibitem{S} Lawrence Somer and Michal K\v{r}\'{\i}\v{z}ek,
+\href{https://www.fq.math.ca/Papers1/51-4/SomerKrizekFixedPoints.pdf}{Fixed points and upper bounds for the rank of appearance in Lucas sequences},
+\emph{Fibonacci Quarterly} \textbf{51} (2013), 291--306.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

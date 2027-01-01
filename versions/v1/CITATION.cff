@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Polynomial multipliers for gibonacci sequences: Answering the question of Glampe, Joshi, Malla, Richey and Wright"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2027-01-01"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/glampe-2026-six-period-multipliers?version=1"
+license: "CC-BY-4.0"
